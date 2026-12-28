@@ -2,6 +2,10 @@
 
 A responsive, single-page SaaS workspace concept built with semantic HTML, CSS and vanilla JavaScript. The page presents product positioning, feature concepts, a workflow, a starter pricing panel and calls to action.
 
+## 🌐 Live Demo
+
+🚀 Visit NOVA Website (https://vinodsable.github.io/nova-saas-landing-page/)
+
 ## Preview
 
 Open `index.html` in a browser. For local development, use VS Code with the Live Server extension or run any static file server from the project directory.
