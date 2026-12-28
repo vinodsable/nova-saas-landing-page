@@ -1,7 +1,0 @@
-Static source checks
-HTML IDs: 8
-Duplicate IDs: None
-Missing fragment targets: None
-Missing local references: None
-JavaScript syntax: not browser-executed; verify with Node.js if available.
-Visual/browser testing: not performed in this environment.
